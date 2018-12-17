@@ -1,5 +1,7 @@
 ### Språk
-* (PHP)
+* Ruby
+* Coffescript
+* PHP
 
 ### Ramverk
 * Smashing
