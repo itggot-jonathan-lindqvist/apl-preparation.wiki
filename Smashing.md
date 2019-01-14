@@ -15,3 +15,5 @@ Docker
 **9-1-2019:** Började dagen med att göra om det i coffeescript men behövde göra att den bara körde varje sekund, dock om man gjorde en sleep funktion så frös hela hemsidan/dashboarden. Det jag kom fram till vara att det inte funkade med coffeescript och jobs var det rätta sätt. Sedan kollade jag vad Mike gjorde och samarbetade med honom, han gjorde en widget som fick info från kubernetes. Nästa gång ska jag köra docker och kubernetes så jag kommer ihåg det.
 
 **10-1-2019:** Läste igenom guiden för docker och kubernets följde båda guiderna igen. Sedan samarbetade jag vidare med Mike. Inga riktiga problem förutom att aktivera en del av apin för kubernetes. Nästa gång ska jag försöka göra om Mikes widget fast för min dashboard.  
+
+**11-1-2019:** Började med att skapa en img med docker för en väldigt basic hemsida, sedan satte jag upp kubernetes med denna image på dess pods. Fick igång allt med kubernetes och docker hade jag jag problem med att komma åt sidan som kubernetes nu skötte. Löste inte det. Och nästa gång ska jag använda mig utav deras img i guiden för att se om den fungerar.
