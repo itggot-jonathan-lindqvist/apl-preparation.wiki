@@ -23,3 +23,5 @@ Docker
 **15-1-2019:** Jobbade med docker-compose, gick ganska felfritt. Hade enbart problem med att när man skapade en image så var man tvungen att ta bort den manuellt om man gjorde något fel vilket jag missade först. Sedan gick jag igenom gamla kubernetes guides om det var något jag hade glömt av. Men imorgon ska jag kolla på secrets.
 
 **16-1-2019:** Lärde mig mer om secrets och hur man kan använda det. Hade i inte några problem direkt. Nästa gång ska jag skapa en dashboard image till kubernetes.
+
+**17-1-2019:** Klonade alpine_smashing, byggde en image, körde den med docker för att se om den funkade. Sedan pushade jag upp imagen till dockerhub. Efter det satte jag upp en deployment med kubernetes med den imagen. Hade enbart lite problem med att skapa en yml-fil men fick hjälp av Mike. Sedan ett litet irriterande problem va med att "exposea" porter. När jag var klar med detta läste jag en guide på Scrumban. Och nästa gång ska jag lära mig mer coffeescript.
