@@ -28,4 +28,4 @@ Docker
 
 **18-1-2019:** Började skapa widgets som enbart skulle fungera med coffeescript, första widgeten blev en knapp som skulle "tända" och "släcka" en "lampa". Hade problem med att det finns funktionalitet inbyggt med smashing som jag inte visste när jag började. Sedan upptäckte jag att jquery finns redan, vilket underlättade mycket. Fick inte knappen helt att fungera. Nästa gång ska jag lösa det och börja på nästa widget. 
 
-**21-1-2019:** Blev klar med widigetn då jag upptäckte hur man faktiskt aktiverade en funktion. Sedan förbättrade jag funktionen. Efter detta började jag på nästa coffeescript widget, som skulle ta ett namn som input och sedan välkomna den personen. 
+**21-1-2019:** Blev klar med widigetn då jag upptäckte hur man faktiskt aktiverade en funktion. Sedan förbättrade jag funktionen. Efter detta började jag på nästa coffeescript widget, som skulle ta ett namn som input och sedan välkomna den personen. Hade lite problem med att skicka tillbaka namnet till html men löste det ganska snabbt. Nästa gång ska jag skapa ytterligare en widget som använder mycket coffeescript.
