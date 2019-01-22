@@ -25,3 +25,7 @@ Docker
 **16-1-2019:** Lärde mig mer om secrets och hur man kan använda det. Hade i inte några problem direkt. Nästa gång ska jag skapa en dashboard image till kubernetes.
 
 **17-1-2019:** Klonade alpine_smashing, byggde en image, körde den med docker för att se om den funkade. Sedan pushade jag upp imagen till dockerhub. Efter det satte jag upp en deployment med kubernetes med den imagen. Hade enbart lite problem med att skapa en yml-fil men fick hjälp av Mike. Sedan ett litet irriterande problem va med att "exposea" porter. När jag var klar med detta läste jag en guide på Scrumban. Och nästa gång ska jag lära mig mer coffeescript.
+
+**18-1-2019:** Började skapa widgets som enbart skulle fungera med coffeescript, första widgeten blev en knapp som skulle "tända" och "släcka" en "lampa". Hade problem med att det finns funktionalitet inbyggt med smashing som jag inte visste när jag började. Sedan upptäckte jag att jquery finns redan, vilket underlättade mycket. Fick inte knappen helt att fungera. Nästa gång ska jag lösa det och börja på nästa widget. 
+
+**21-1-2019:** Blev klar med widigetn då jag upptäckte hur man faktiskt aktiverade en funktion. Sedan förbättrade jag funktionen. Efter detta började jag på nästa coffeescript widget, som skulle ta ett namn som input och sedan välkomna den personen. 
